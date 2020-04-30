@@ -13,16 +13,23 @@ You need ros plugins for gazebo inorder to publish sensor messages to ros nodes.
 Install these prerequisite packages with : 
 
 `sudo apt-get install python-catkin-tools`
+
 `python3-dev python3-numpy`
+
 `sudo apt-get install python3.7-dev`
 
 Uninstall your existing opencv and install via
 
 `pip3 install opencv-contrib-python`
+
 `cd catkin_ws`
+
 `catkin config -DPYTHON_EXECUTABLE=/usr/bin/python3 -DPYTHON_INCLUDE_DIR=/usr/include/python3.6m -DPYTHON_LIBRARY=/usr/lib/x86_64-linux-gnu/libpython3.6m.so`
+
 `catkin config --install`
+
 `cd src`
+
 `git clone -b melodic https://github.com/ros-perception/vision_opencv.git`
 
 Type
@@ -36,9 +43,13 @@ Output will be something like this:
 Note the version 1.13.0
 
 `cd src/vision_opencv/`
+
 `git checkout 1.13.0 (Your version)`
+
 `cd ../../`
+
 `catkin build cv_bridge`
+
 `source install/setup.bash --extend `( This one you have to run every time before you going to run codes with cv_bridge or add the appropriate path in your .zshrc)
 
 Now to check if everything is correctly installed:
