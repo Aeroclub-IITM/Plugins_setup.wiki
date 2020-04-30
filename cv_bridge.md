@@ -1,7 +1,9 @@
 ## Cv-bridge
 
 It is a package to convert camera image(video feed) from simulation environment which are published onto a ros topic to usable form for cv purposes.
-Default drone in px4 publishes to /iris/camera_red_iris/image_raw topic.We will be focussing to get output from it.
+Default drone in px4 publishes to /iris/camera_red_iris/image_raw topic.We will be focussing to get output from it.In ardupilot the plugin we made will publish it to /webcam/image_raw.
+Type rostopic info to see more details and rosmsg show to reveal the structure of datatype.
+
 I am using python3 and it works with opencv >2.5
 
 ## Installation
