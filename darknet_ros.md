@@ -28,21 +28,21 @@ If you encounter with errors like broken packages,
 
 Uninstall cuda with
 
-dpkg -l | grep cuda- | awk '{print $2}' | xargs -n1 sudo dpkg --purge --force-all
+`dpkg -l | grep cuda- | awk '{print }' | xargs -n1 sudo dpkg --purge --force-all`
 
 If you are getting warnings like this
 
-dpkg: warning: while removing cuda-nvtx-10-2, directory '/usr/local/cuda-10.2/targets/x86_64-linux/include' not empty so not removed
+`dpkg: warning: while removing cuda-nvtx-10-2, directory '/usr/local/cuda-10.2/targets/x86_64-linux/include' not empty so not removed`
 
-dpkg: warning: while removing cuda-nvtx-10-2, directory '/usr/local/cuda-10.2/targets/x86_64-linux/lib' not empty so not removed
+`dpkg: warning: while removing cuda-nvtx-10-2, directory '/usr/local/cuda-10.2/targets/x86_64-linux/lib' not empty so not removed`
 
 Then rm -rf your cuda folder, it will fix this.
 
 Now clone the darknet_ros repo in your workspace
 
-cd ~/catkin_ws/src
+`cd ~/catkin_ws/src`
 
-git clone --recursive ​ https://github.com/leggedrobotics/darknet_ros.git
+`git clone --recursive ​ https://github.com/leggedrobotics/darknet_ros.git`
 
 Now go to catkin_ws/src/darknet_ros/darknet/src , open gemm.c and change
 
@@ -52,7 +52,7 @@ cudaDeviceSynchronize();
 
 ![darknet](https://github.com/Aeroclub-IITM/Setting_up_sensors/blob/master/images/darknet.png)
 
-catkin build -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER=/usr/bin/gcc-6  to build in release mode
+`catkin build -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER=/usr/bin/gcc-6` to build in release mode
 
 In the file ros.yaml specifies ros parameters. You can find this file under darknet_ros/darknet_ros/config.
 
@@ -66,7 +66,7 @@ The file darknet_ros.launch will launch the darknet/yolo ros node. You can find 
 
 in this file you can choose which version of yolo you would like to run by changing
 
-<arg name="network_param_file" default="$(find darknet_ros)/config/yolov2-tiny.yaml"/>
+`<arg name="network_param_file" default="$(find darknet_ros)/config/yolov2-tiny.yaml"/>`
 
 the options are as follows
 
@@ -86,29 +86,31 @@ Eg:For finding out the type of object it detected.
 
  C++
 
-#include <darknet_ros_msgs/BoundingBoxes.h>
+`#include <darknet_ros_msgs/BoundingBoxes.h>`
 
-void detection_cb(const darknet_ros_msgs::BoundingBoxes::ConstPtr& msg)
+`void detection_cb(const darknet_ros_msgs::BoundingBoxes::ConstPtr& msg)`
 
-{
+`{`
 
-for( int i=0; i < msg->bounding_boxes.size(); i++)
+`for( int i=0; i < msg->bounding_boxes.size(); i++)`
 
-{
+`{`
 
-ROS_INFO("%s detected", msg->bounding_boxes[i].Class.c_str());
+`ROS_INFO("%s detected", msg->bounding_boxes[i].Class.c_str());`
 
-}
+`}`
 
-}
+`}`
 
-ros::Subscriber sub = n.subscribe("/darknet_ros/bounding_boxes", 1, detection_cb);
+`ros::Subscriber sub = n.subscribe("/darknet_ros/bounding_boxes", 1, detection_cb);`
 
 Python
 
-from darknet_ros_msgs.msg import BoundingBoxes
+`from darknet_ros_msgs.msg import BoundingBoxes`
 
-mid=data.bounding_boxes[i].Class
+`mid=data.bounding_boxes[i].Class`
 
-rospy.Subscriber("/darknet_ros/bounding_boxes", BoundingBoxes, callback)
+`rospy.Subscriber("/darknet_ros/bounding_boxes", BoundingBoxes, callback)`
+
+
 
