@@ -62,5 +62,5 @@ Type python3 in terminal and
 
 If this doesn't give any errors you are good to go.
 
-A sample program to display video feed is here.
+A sample program to display video feed is [here](https://github.com/Aeroclub-IITM/Setting_up_sensors).
 
