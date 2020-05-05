@@ -108,7 +108,9 @@ Python
 
 `from darknet_ros_msgs.msg import BoundingBoxes`
 
-`mid=data.bounding_boxes[i].Class`
+`def callback(data):`
+
+      `mid=data.bounding_boxes[i].Class`
 
 `rospy.Subscriber("/darknet_ros/bounding_boxes", BoundingBoxes, callback)`
 
