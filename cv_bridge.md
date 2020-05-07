@@ -14,9 +14,7 @@ You need ros plugins for gazebo inorder to publish sensor messages to ros nodes.
 
 Install these prerequisite packages with : 
 
-`sudo apt-get install python-catkin-tools`
-
-`python3-dev python3-numpy`
+`sudo apt-get install python-catkin-tools python3-dev python3-numpy`
 
 `sudo apt-get install python3.7-dev`
 
