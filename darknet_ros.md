@@ -76,7 +76,9 @@ the options are as follows
 
 ● yolov3: about as fast as v2, but more accurate. Yolo v3 has a high GPU ram requirement to train and run. If your graphics card does not have enough ram,use yolo v2.
 
-● tiny-yolo: Very fast yolo model. Would recommend for applications where speed is most important. Works very well on Nvidia JetsonNow roslaunch darknet_ros darknet_ros.launch will launch the node.
+● tiny-yolo: Very fast yolo model. Would recommend for applications where speed is most important. Works very well on Nvidia Jetson.
+
+Now `roslaunch darknet_ros darknet_ros.launch` will launch the node.
 
 Darknet_ros uses unique topics to transfer data.
 
