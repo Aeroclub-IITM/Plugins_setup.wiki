@@ -12,5 +12,7 @@ To setup darknet_ros for object classification.
 
 [darknet_ros](https://github.com/Aeroclub-IITM/Setting_up_sensors/wiki/darknet_ros)
 
+[px4 avoidance](https://github.com/Aeroclub-IITM/Plugins_setup/wiki/px4-avoidance)
+
 
 
