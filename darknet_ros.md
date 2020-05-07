@@ -42,7 +42,7 @@ Now clone the darknet_ros repo in your workspace
 
 `cd ~/catkin_ws/src`
 
-`git clone --recursive ​ https://github.com/leggedrobotics/darknet_ros.git`
+`git clone --recursive https://github.com/leggedrobotics/darknet_ros.git`
 
 Now go to catkin_ws/src/darknet_ros/darknet/src , open gemm.c and change
 
