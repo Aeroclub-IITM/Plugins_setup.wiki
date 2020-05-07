@@ -9,7 +9,7 @@ to be there in your catkin_ws to use with ros.
 
 `cd ~/catkin_ws/src`
 
-`git clone ​ https://github.com/Intelligent-Quads/iq_sim.git`
+`git clone ​https://github.com/Intelligent-Quads/iq_sim.git`
 
 `cd ~/catkin_ws`
 
