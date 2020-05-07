@@ -6,7 +6,7 @@ Open to edit iris_base.xacro. Before the <!-- Mount an ADIS16448 IMU. --> , I ad
 
 `<!-- Mount a camera -->`
 
-`<xacro:camera_macro`
+    `<xacro:camera_macro`
 
     `namespace="${namespace}"`
 
@@ -40,7 +40,7 @@ Open to edit iris_base.xacro. Before the <!-- Mount an ADIS16448 IMU. --> , I ad
 
     `<origin xyz="0 0 -0.07" rpy="0 1.57079 0"/>`
 
-`</xacro:camera_macro>`
+    `</xacro:camera_macro>`
 
 Open a terminal,
 
