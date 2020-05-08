@@ -26,8 +26,6 @@ Uninstall your existing opencv and install via
 
 `catkin config -DPYTHON_EXECUTABLE=/usr/bin/python3 -DPYTHON_INCLUDE_DIR=/usr/include/python3.6m -DPYTHON_LIBRARY=/usr/lib/x86_64-linux-gnu/libpython3.6m.so`
 
-`catkin config --install`
-
 `cd src`
 
 `git clone -b melodic https://github.com/ros-perception/vision_opencv.git`
@@ -49,8 +47,6 @@ Note the version 1.13.0
 `cd ../../`
 
 `catkin build cv_bridge`
-
-`source install/setup.zsh --extend `( This one you have to run every time before you going to run codes with cv_bridge or add the appropriate path in your .zshrc)
 
 Now to check if everything is correctly installed:
 
