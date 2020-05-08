@@ -50,7 +50,7 @@ Note the version 1.13.0
 
 `catkin build cv_bridge`
 
-`source install/setup.bash --extend `( This one you have to run every time before you going to run codes with cv_bridge or add the appropriate path in your .zshrc)
+`source install/setup.zsh --extend `( This one you have to run every time before you going to run codes with cv_bridge or add the appropriate path in your .zshrc)
 
 Now to check if everything is correctly installed:
 
