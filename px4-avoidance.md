@@ -14,6 +14,8 @@ After installing px4 sitl with gazebo and ros,
 
 `catkin build -w ~/catkin_ws`
 
+`cd`
+
 `cd Firmware`
 
 `./Tools/setup/ubuntu.sh --no-sim-tools --no-nuttx`  Run this if you haven't ran yet.
