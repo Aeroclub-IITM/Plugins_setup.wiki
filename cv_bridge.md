@@ -46,7 +46,9 @@ Note the version 1.13.0
 
 `cd ../../`
 
-`catkin build cv_bridge`
+`catkin clean`
+
+`catkin build`
 
 Now to check if everything is correctly installed:
 
