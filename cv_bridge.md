@@ -40,13 +40,17 @@ Output will be something like this:
 
 Note the version 1.13.0
 
-`cd src/vision_opencv/`
+`cd vision_opencv/`
 
 `git checkout 1.13.0 (Your version)`
 
 `cd ../../`
 
 `catkin clean`
+
+`rm -rf .catkin_tools`
+
+`catkin config -DPYTHON_EXECUTABLE=/usr/bin/python3 -DPYTHON_INCLUDE_DIR=/usr/include/python3.6m -DPYTHON_LIBRARY=/usr/lib/x86_64-linux-gnu/libpython3.6m.so`
 
 `catkin build`
 
