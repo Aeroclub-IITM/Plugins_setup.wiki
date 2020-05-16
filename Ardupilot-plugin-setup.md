@@ -15,7 +15,7 @@ to be there in your catkin_ws to use with ros.
 
 `catkin build`
 
-`Source ~/.zshrc`
+`source ~/.zshrc`
 
 Now to launch gazebo+ros,
 
