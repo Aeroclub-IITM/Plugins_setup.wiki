@@ -8,6 +8,8 @@ After installing px4 sitl with gazebo and ros,
 
 `sudo apt install ros-melodic-stereo-image-proc ros-melodic-image-view`
 
+`sudo apt install ros-kinetic-octomap-msgs`
+
 `cd ~/catkin_ws/src`
 
 `git clone https://github.com/PX4/avoidance.git`
