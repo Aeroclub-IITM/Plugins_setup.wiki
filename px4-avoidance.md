@@ -4,7 +4,7 @@ After installing px4 sitl with gazebo and ros,
 
 `rosdep update`
 
-`sudo apt install libpcl1 ros-melodic-octomap`  For creating a map from point cloud output from sensor.
+`sudo apt install libpcl1 "ros-melodic-octomap-*"`  For creating a map from point cloud output from sensor.
 
 `sudo apt install ros-melodic-stereo-image-proc ros-melodic-image-view`
 
